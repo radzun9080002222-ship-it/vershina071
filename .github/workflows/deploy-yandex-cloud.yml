@@ -17,12 +17,12 @@ env:
   AWS_SECRET_ACCESS_KEY: ${{ secrets.YC_STATIC_SECRET_ACCESS_KEY }}
   AWS_DEFAULT_REGION: ru-central1
   AWS_EC2_METADATA_DISABLED: true
-  YC_BUCKET: vershina71.ru
+  YC_BUCKET: vershina071.ru
   YC_ENDPOINT: https://storage.yandexcloud.net
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
