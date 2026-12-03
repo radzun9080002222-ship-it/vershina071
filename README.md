@@ -4,10 +4,10 @@
 
 ## Публикация
 
-- Домен: https://vershina071.ru/
+- Домен: https://chisto071.ru/
 - Репозиторий: https://github.com/radzun9080002222-ship-it/vershina071
 - GitHub Pages собирается workflow из ветки `main`.
-- CNAME, canonical, Open Graph, robots.txt и sitemap настроены на `vershina071.ru`.
+- CNAME, canonical, Open Graph, robots.txt и sitemap настроены на `chisto071.ru`.
 
 ## Запуск
 
